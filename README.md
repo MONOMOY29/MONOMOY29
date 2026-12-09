@@ -4,7 +4,7 @@ B.Tech CSE student at Academy of Technology (MAKAUT), batch of 2029.
 
 ## What I'm learning
 - Data structures & algorithms in Python and C
-- Flask and building small web apps
+- Building small web apps
 - Writing tests and using Git properly
 
 ## Skills
