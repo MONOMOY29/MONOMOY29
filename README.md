@@ -20,6 +20,7 @@ I am a third-semester B.Tech Computer Science & Engineering student at Academy o
 - **[Volunteer AI Coordinator](https://github.com/MONOMOY29/volunteer-ai-coordinator):** Volunteer-to-NGO-task matching prototype using Gemini with a rule-based fallback (FastAPI). Team HQ DOPAMINE. My part: FastAPI backend, Gemini matching with fallback, Render deployment, README, and security cleanup · [API](https://volunteer-ai-coordinator.onrender.com)
 - **[CareLoop](https://github.com/sanchayansaha2025-tech/careloop):** Healthcare care-plan coordination project built for SYNAPSE 1.0 (team of four, team-owned repository). My part: integration and presentation.
 - **[LegalEase AI](https://github.com/MONOMOY29/legal-ease-ai):** Explains Indian rental agreements and flags potentially risky clauses (informational only, not legal advice; Streamlit + Gemini, pytest). Solo project.
+- **[TeacherFlow AI](https://github.com/samirkshaw/TeacherFlow-AI)** *(Team HQ DOPAMINE · Apr 2026 · [Live App](https://hq-dopamine-ps-04-43c3.vercel.app))*: AI-powered classroom analytics platform detecting student learning gaps with subject dashboards, weakness heatmaps, and Gemini AI insights. My part: wiring the teacher dashboard to real dynamic data. Built with AI assistance.
 
 ## Hackathons & Competitions
 - **SYNAPSE 1.0** (IEEE SMC Student Branch Chapter, KGEC · Oct 2026): Finalist with Team Gita Yoddhas (four members). My part: integration and presentation. The team placed 8th among finalists per event results.
