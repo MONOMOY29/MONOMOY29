@@ -13,6 +13,7 @@ I am a third-semester B.Tech Computer Science & Engineering student at Academy o
 - **Used in AI-assisted projects:** Flask, FastAPI, Streamlit, Gemini API, Node.js / Express, React / TypeScript
 
 ## Featured Projects
+- **[Global Pulse (NYE 2027)](https://github.com/MONOMOY29/global-pulse)** *(Solo · [Live App](https://global-pulse-theta.vercel.app))*: Timezone-synchronized New Year's Eve 2027 web app with live Open-Meteo weather overlays and persistent Tone.js mood audio (`React`, `Vite`, `Tailwind CSS`, `Framer Motion`, `Tone.js`). Built with AI assistance.
 - **[Prompt Firewall](https://github.com/MONOMOY29/prompt-firewall):** Real-time prompt injection & jailbreak firewall using hybrid rules, fine-tuned DistilBERT, and an output leak guard (FastAPI + React/Streamlit). Team project (Doomsnight: ML Sprint 2026). My part: FastAPI backend, rule engine, output guard, and GitHub lead.
 - **[Celebration & Event Planner](https://github.com/MONOMOY29/celebration-planner-ai):** Calculates budget splits with plain Python, generates a Gemini-assisted event timeline validated by code, and supports instant re-planning (Streamlit + Gemini, 31 automated tests, CI passing). Solo project · [Live App](https://celebration-planner-ai-6vuhredcku5jxbzkjzcpc8.streamlit.app/)
 - **[Chunav Mitra](https://github.com/MONOMOY29/election-edu-assistant):** Election-education assistant explaining Indian elections through AI chat, a timeline, a quiz, and a glossary (Flask + Gemini). Solo project · [Live App](https://election-edu-assistant.onrender.com)
